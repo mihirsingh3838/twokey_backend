@@ -1,0 +1,17 @@
+.env
+.vercel
+.env_prod
+.env_dev
+fileoperations/__pycache__
+# fileoperations/migrations
+logic/__pycache__
+# logic/migrations
+authenticate/__pycache__
+# authenticate/migrations
+backend/__pycache__
+# backend/migrations
+keys/firebase.json
+users/__pycache__
+firebase_auth/__pycache__
+venv/
+.venv/
